@@ -1,0 +1,3 @@
+A high-end [**home recording studio**](https://www.proaudiola.com/article-a/313.htm) would require a range of equipment to ensure the best possible audio quality and expandable workflow. We here at Pro Audio LA specialize in all things production and recording, including high end home recording studios.
+
+[![](https://www.proaudiola.com/v/vspfiles/assets/images/mashternator_high_end_home_recording_studio_with_Gold_conser_mi_b3d295e5-380b-4aa2-99e5-3cc482c4fd62.png)](https://www.proaudiola.com/article-a/313.htm)
